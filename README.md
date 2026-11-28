@@ -36,7 +36,7 @@ Geography       cities → theatres → screens
 Catalogue       movies, seat_classes, seats
 Scheduling      shows, show_seat_prices
 Booking         show_seats ← bookings ← booking_seats
-Idempotency     users, payment_events
+Idempotency:     users, payment_events
 ```
 
 ### Entity Summary
